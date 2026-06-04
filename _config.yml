@@ -1,0 +1,15 @@
+title: First-Order Linear Differential Equations
+author: Jude A. Okolie
+logo: ""
+execute:
+  execute_notebooks: "off"
+html:
+  use_repository_button: true
+  use_issues_button: false
+  use_edit_page_button: false
+repository:
+  url: https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
+  branch: main
+  path_to_book: .
+launch_buttons:
+  notebook_interface: classic
