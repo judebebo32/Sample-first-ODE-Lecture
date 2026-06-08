@@ -1,15 +1,24 @@
 title: First-Order Linear Differential Equations
 author: Jude A. Okolie
+copyright: "2026"
 logo: ""
+
 execute:
   execute_notebooks: "off"
+
 html:
   use_repository_button: true
   use_issues_button: false
   use_edit_page_button: false
+
 repository:
-  url: https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
+  url: https://github.com/judebebo32/Sample-first-ODE-Lecture
   branch: main
   path_to_book: .
+
 launch_buttons:
   notebook_interface: classic
+
+sphinx:
+  config:
+    copyright: "2026, Jude A. Okolie"
